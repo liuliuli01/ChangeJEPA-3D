@@ -1,0 +1,5979 @@
+{
+  "target_shape": [
+    128,
+    160,
+    128
+  ],
+  "upstream_scans": [
+    {
+      "scan_id": "msseg16_Training_Center_01_Patient_01",
+      "patient_id": "msseg16_Training_Center_01_Patient_01",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3278953926870598,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_01_Patient_02",
+      "patient_id": "msseg16_Training_Center_01_Patient_02",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.487297761762596,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.5078,
+        0.5078
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_01_Patient_03",
+      "patient_id": "msseg16_Training_Center_01_Patient_03",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3915586279013368,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_01_Patient_04",
+      "patient_id": "msseg16_Training_Center_01_Patient_04",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0919059000243232,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_01_Patient_05",
+      "patient_id": "msseg16_Training_Center_01_Patient_05",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2796507634931586,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_07_Patient_01",
+      "patient_id": "msseg16_Training_Center_07_Patient_01",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.435832182323793,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_07_Patient_02",
+      "patient_id": "msseg16_Training_Center_07_Patient_02",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3111491571180522,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_07_Patient_03",
+      "patient_id": "msseg16_Training_Center_07_Patient_03",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3504394853953272,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_07_Patient_04",
+      "patient_id": "msseg16_Training_Center_07_Patient_04",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4202381967916011,
+      "raw_slice_mm": 1.249847412109375,
+      "raw_zooms": [
+        1.2498,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_07_Patient_05",
+      "patient_id": "msseg16_Training_Center_07_Patient_05",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5001322354850588,
+      "raw_slice_mm": 1.2498931884765625,
+      "raw_zooms": [
+        1.2499,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_08_Patient_01",
+      "patient_id": "msseg16_Training_Center_08_Patient_01",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5441851768478794,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_08_Patient_02",
+      "patient_id": "msseg16_Training_Center_08_Patient_02",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3305063720286605,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_08_Patient_03",
+      "patient_id": "msseg16_Training_Center_08_Patient_03",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.383680728438709,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_08_Patient_04",
+      "patient_id": "msseg16_Training_Center_08_Patient_04",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3867865707423797,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Training_Center_08_Patient_05",
+      "patient_id": "msseg16_Training_Center_08_Patient_05",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5140144331244383,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_01",
+      "patient_id": "msseg16_Testing_Center_01_Patient_01",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3071746712680077,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.5078,
+        0.5078
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_02",
+      "patient_id": "msseg16_Testing_Center_01_Patient_02",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3263171879231619,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_03",
+      "patient_id": "msseg16_Testing_Center_01_Patient_03",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4293604467985221,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_04",
+      "patient_id": "msseg16_Testing_Center_01_Patient_04",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4526374305343714,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.5078,
+        0.5078
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_05",
+      "patient_id": "msseg16_Testing_Center_01_Patient_05",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4975029774162796,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_06",
+      "patient_id": "msseg16_Testing_Center_01_Patient_06",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.340277645764127,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_07",
+      "patient_id": "msseg16_Testing_Center_01_Patient_07",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4591649064031669,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_08",
+      "patient_id": "msseg16_Testing_Center_01_Patient_08",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1676889824320205,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_09",
+      "patient_id": "msseg16_Testing_Center_01_Patient_09",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2207566042372997,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_01_Patient_10",
+      "patient_id": "msseg16_Testing_Center_01_Patient_10",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_01",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3111738944755584,
+      "raw_slice_mm": 1.0999999046325684,
+      "raw_zooms": [
+        1.1,
+        0.498,
+        0.498
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_03_Patient_01",
+      "patient_id": "msseg16_Testing_Center_03_Patient_01",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_03",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3457339153393357,
+      "raw_slice_mm": 0.8999481201171875,
+      "raw_zooms": [
+        0.8999,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_03_Patient_02",
+      "patient_id": "msseg16_Testing_Center_03_Patient_02",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_03",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2472463286141104,
+      "raw_slice_mm": 0.8996756076812744,
+      "raw_zooms": [
+        0.8997,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_03_Patient_03",
+      "patient_id": "msseg16_Testing_Center_03_Patient_03",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_03",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1908776233889085,
+      "raw_slice_mm": 0.8994060158729553,
+      "raw_zooms": [
+        0.8994,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_03_Patient_04",
+      "patient_id": "msseg16_Testing_Center_03_Patient_04",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_03",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5360462501351118,
+      "raw_slice_mm": 0.8998508453369141,
+      "raw_zooms": [
+        0.8999,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_03_Patient_05",
+      "patient_id": "msseg16_Testing_Center_03_Patient_05",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_03",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.24751778261614,
+      "raw_slice_mm": 0.9002612233161926,
+      "raw_zooms": [
+        0.9003,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_03_Patient_06",
+      "patient_id": "msseg16_Testing_Center_03_Patient_06",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_03",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.195537151162388,
+      "raw_slice_mm": 0.8999805450439453,
+      "raw_zooms": [
+        0.9,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_03_Patient_07",
+      "patient_id": "msseg16_Testing_Center_03_Patient_07",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_03",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2973432131170448,
+      "raw_slice_mm": 0.8999718427658081,
+      "raw_zooms": [
+        0.9,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_03_Patient_08",
+      "patient_id": "msseg16_Testing_Center_03_Patient_08",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_03",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.192370306979739,
+      "raw_slice_mm": 0.899902880191803,
+      "raw_zooms": [
+        0.8999,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_01",
+      "patient_id": "msseg16_Testing_Center_07_Patient_01",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0693247895687819,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_02",
+      "patient_id": "msseg16_Testing_Center_07_Patient_02",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5129535539017525,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_03",
+      "patient_id": "msseg16_Testing_Center_07_Patient_03",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2909153738291934,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_04",
+      "patient_id": "msseg16_Testing_Center_07_Patient_04",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4881388051435351,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0547,
+        1.0547
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_05",
+      "patient_id": "msseg16_Testing_Center_07_Patient_05",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2471368245314807,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_06",
+      "patient_id": "msseg16_Testing_Center_07_Patient_06",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.451845484552905,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_07",
+      "patient_id": "msseg16_Testing_Center_07_Patient_07",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.429778397869086,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_08",
+      "patient_id": "msseg16_Testing_Center_07_Patient_08",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3149567872460466,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_09",
+      "patient_id": "msseg16_Testing_Center_07_Patient_09",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6088616866909433,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_07_Patient_10",
+      "patient_id": "msseg16_Testing_Center_07_Patient_10",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_07",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.221450138837099,
+      "raw_slice_mm": 1.25,
+      "raw_zooms": [
+        1.25,
+        1.0352,
+        1.0352
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_01",
+      "patient_id": "msseg16_Testing_Center_08_Patient_01",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4326178212980696,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_02",
+      "patient_id": "msseg16_Testing_Center_08_Patient_02",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5312267704893643,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_03",
+      "patient_id": "msseg16_Testing_Center_08_Patient_03",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8015461333748182,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_04",
+      "patient_id": "msseg16_Testing_Center_08_Patient_04",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.54283916057625,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_05",
+      "patient_id": "msseg16_Testing_Center_08_Patient_05",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.283625486761126,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_06",
+      "patient_id": "msseg16_Testing_Center_08_Patient_06",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2962108973205462,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_07",
+      "patient_id": "msseg16_Testing_Center_08_Patient_07",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1967457677331386,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_08",
+      "patient_id": "msseg16_Testing_Center_08_Patient_08",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4085225698289916,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_09",
+      "patient_id": "msseg16_Testing_Center_08_Patient_09",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1181405627505507,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "msseg16_Testing_Center_08_Patient_10",
+      "patient_id": "msseg16_Testing_Center_08_Patient_10",
+      "timepoint_idx": 0,
+      "cohort": "MSSEG2016",
+      "center": "Center_08",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3275376053247228,
+      "raw_slice_mm": 0.7440476417541504,
+      "raw_zooms": [
+        0.7,
+        0.744,
+        0.744
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient01",
+      "patient_id": "ljub3t_patient01",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1618782455008958,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient02",
+      "patient_id": "ljub3t_patient02",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2224260974291874,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient03",
+      "patient_id": "ljub3t_patient03",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0882258577380455,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient04",
+      "patient_id": "ljub3t_patient04",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.355026265308652,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient05",
+      "patient_id": "ljub3t_patient05",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1446262768600324,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient06",
+      "patient_id": "ljub3t_patient06",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2794306170855552,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient07",
+      "patient_id": "ljub3t_patient07",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0310577903845575,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient08",
+      "patient_id": "ljub3t_patient08",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1216354537253892,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient09",
+      "patient_id": "ljub3t_patient09",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0432049787522102,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient10",
+      "patient_id": "ljub3t_patient10",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1637675935591396,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient11",
+      "patient_id": "ljub3t_patient11",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2696008047898388,
+      "raw_slice_mm": 0.8999999761581421,
+      "raw_zooms": [
+        0.9,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient12",
+      "patient_id": "ljub3t_patient12",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2147540099720189,
+      "raw_slice_mm": 0.8000019788742065,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient13",
+      "patient_id": "ljub3t_patient13",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1514763705652409,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient14",
+      "patient_id": "ljub3t_patient14",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2028312862341295,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient15",
+      "patient_id": "ljub3t_patient15",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1069541142427042,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient16",
+      "patient_id": "ljub3t_patient16",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0524022736013272,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient17",
+      "patient_id": "ljub3t_patient17",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0565718346323343,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient18",
+      "patient_id": "ljub3t_patient18",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1140155031461707,
+      "raw_slice_mm": 0.8999999761581421,
+      "raw_zooms": [
+        0.9,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient19",
+      "patient_id": "ljub3t_patient19",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0245770368662033,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient20",
+      "patient_id": "ljub3t_patient20",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0768366616492964,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient21",
+      "patient_id": "ljub3t_patient21",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2097500444911424,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient22",
+      "patient_id": "ljub3t_patient22",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.187304782678258,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient23",
+      "patient_id": "ljub3t_patient23",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.147075670168931,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient24",
+      "patient_id": "ljub3t_patient24",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3989363074144168,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient25",
+      "patient_id": "ljub3t_patient25",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0857051176682875,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient26",
+      "patient_id": "ljub3t_patient26",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 0.968746721278827,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient27",
+      "patient_id": "ljub3t_patient27",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2161338361521634,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient28",
+      "patient_id": "ljub3t_patient28",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2146448077953576,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient29",
+      "patient_id": "ljub3t_patient29",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2209214452046369,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "ljub3t_patient30",
+      "patient_id": "ljub3t_patient30",
+      "timepoint_idx": 0,
+      "cohort": "Ljubljana3T",
+      "center": "UMC_Ljubljana",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": true,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.0869542894803623,
+      "raw_slice_mm": 0.800000011920929,
+      "raw_zooms": [
+        0.8,
+        0.4688,
+        0.4688
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_69",
+      "patient_id": "wmh_Singapore_69",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.339947509765625,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_53",
+      "patient_id": "wmh_Singapore_53",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3170410156249999,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_56",
+      "patient_id": "wmh_Singapore_56",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1626105457103222,
+      "raw_slice_mm": 2.9999988079071045,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_51",
+      "patient_id": "wmh_Singapore_51",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.177734375,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_59",
+      "patient_id": "wmh_Singapore_59",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.2587041134451284,
+      "raw_slice_mm": 3.0000011920928955,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_65",
+      "patient_id": "wmh_Singapore_65",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.2962769584875788,
+      "raw_slice_mm": 3.000000238418579,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_60",
+      "patient_id": "wmh_Singapore_60",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.2044678691599984,
+      "raw_slice_mm": 3.000000238418579,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_68",
+      "patient_id": "wmh_Singapore_68",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.1987745271384482,
+      "raw_slice_mm": 3.0000033378601074,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_63",
+      "patient_id": "wmh_Singapore_63",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.2233277339400956,
+      "raw_slice_mm": 3.000000238418579,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_55",
+      "patient_id": "wmh_Singapore_55",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2992431640625,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_50",
+      "patient_id": "wmh_Singapore_50",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2751291872089494,
+      "raw_slice_mm": 3.000002384185791,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_58",
+      "patient_id": "wmh_Singapore_58",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2924309216323309,
+      "raw_slice_mm": 2.9999983310699463,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_64",
+      "patient_id": "wmh_Singapore_64",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.3313233479915654,
+      "raw_slice_mm": 3.000000238418579,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_67",
+      "patient_id": "wmh_Singapore_67",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.1202393468411174,
+      "raw_slice_mm": 3.000000238418579,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_62",
+      "patient_id": "wmh_Singapore_62",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.2507951469015097,
+      "raw_slice_mm": 3.0000040531158447,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_54",
+      "patient_id": "wmh_Singapore_54",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.38251953125,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_57",
+      "patient_id": "wmh_Singapore_57",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1065972847791272,
+      "raw_slice_mm": 2.9999983310699463,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_52",
+      "patient_id": "wmh_Singapore_52",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2218992198468186,
+      "raw_slice_mm": 2.999999523162842,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_66",
+      "patient_id": "wmh_Singapore_66",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.414599609375,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Singapore_61",
+      "patient_id": "wmh_Singapore_61",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Singapore",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.299243473826209,
+      "raw_slice_mm": 3.0000007152557373,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_37",
+      "patient_id": "wmh_Utrecht_37",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.9550173751751376,
+      "raw_slice_mm": 3.0000052452087402,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_21",
+      "patient_id": "wmh_Utrecht_21",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4045118908761056,
+      "raw_slice_mm": 3.0000030994415283,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_27",
+      "patient_id": "wmh_Utrecht_27",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7137631665190576,
+      "raw_slice_mm": 2.9999966621398926,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_6",
+      "patient_id": "wmh_Utrecht_6",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1203544565694838,
+      "raw_slice_mm": 3.000000238418579,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_41",
+      "patient_id": "wmh_Utrecht_41",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.1876046037057817,
+      "raw_slice_mm": 3.0000030994415283,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_11",
+      "patient_id": "wmh_Utrecht_11",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.9121371090555888,
+      "raw_slice_mm": 3.0000014305114746,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_49",
+      "patient_id": "wmh_Utrecht_49",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5827983849361378,
+      "raw_slice_mm": 2.999999761581421,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_19",
+      "patient_id": "wmh_Utrecht_19",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.4652070982320176,
+      "raw_slice_mm": 3.0000038146972656,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_17",
+      "patient_id": "wmh_Utrecht_17",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.2730397882432185,
+      "raw_slice_mm": 3.0000009536743164,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_33",
+      "patient_id": "wmh_Utrecht_33",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1757100313739806,
+      "raw_slice_mm": 3.000000238418579,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_2",
+      "patient_id": "wmh_Utrecht_2",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.1916647403709932,
+      "raw_slice_mm": 3.000000476837158,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_31",
+      "patient_id": "wmh_Utrecht_31",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7381825680035043,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_39",
+      "patient_id": "wmh_Utrecht_39",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6304241406118483,
+      "raw_slice_mm": 3.00000262260437,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_23",
+      "patient_id": "wmh_Utrecht_23",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2592149554257595,
+      "raw_slice_mm": 2.9999969005584717,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_4",
+      "patient_id": "wmh_Utrecht_4",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.8476572587515154,
+      "raw_slice_mm": 2.9999992847442627,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_29",
+      "patient_id": "wmh_Utrecht_29",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.6495622069424667,
+      "raw_slice_mm": 3.000000476837158,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_0",
+      "patient_id": "wmh_Utrecht_0",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4156573108373516,
+      "raw_slice_mm": 2.9999992847442627,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_35",
+      "patient_id": "wmh_Utrecht_35",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.2134203592782526,
+      "raw_slice_mm": 2.9999988079071045,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_25",
+      "patient_id": "wmh_Utrecht_25",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.6310144443540504,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Utrecht_8",
+      "patient_id": "wmh_Utrecht_8",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Utrecht",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.73818353497188,
+      "raw_slice_mm": 3.0000016689300537,
+      "raw_zooms": [
+        0.9583,
+        0.9583,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_107",
+      "patient_id": "wmh_Amsterdam_107",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.626693534314438,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_103",
+      "patient_id": "wmh_Amsterdam_103",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5242506708025076,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_137",
+      "patient_id": "wmh_Amsterdam_137",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6555498478267268,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_108",
+      "patient_id": "wmh_Amsterdam_108",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.5586784440031531,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_126",
+      "patient_id": "wmh_Amsterdam_126",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8404711259314603,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_114",
+      "patient_id": "wmh_Amsterdam_114",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6990408561264345,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_110",
+      "patient_id": "wmh_Amsterdam_110",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8004537117940889,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_109",
+      "patient_id": "wmh_Amsterdam_109",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 2.0105753120263508,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_115",
+      "patient_id": "wmh_Amsterdam_115",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.790433934965203,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_116",
+      "patient_id": "wmh_Amsterdam_116",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.685650754150849,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_112",
+      "patient_id": "wmh_Amsterdam_112",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5597752121816448,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_104",
+      "patient_id": "wmh_Amsterdam_104",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.878187116291778,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_100",
+      "patient_id": "wmh_Amsterdam_100",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.594886677498234,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_113",
+      "patient_id": "wmh_Amsterdam_113",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.696636163333744,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_105",
+      "patient_id": "wmh_Amsterdam_105",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": true,
+      "std_voxel_mm3": 1.774687421814627,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_101",
+      "patient_id": "wmh_Amsterdam_101",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.87217337257598,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_106",
+      "patient_id": "wmh_Amsterdam_106",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5968340360788176,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_102",
+      "patient_id": "wmh_Amsterdam_102",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.660148430797901,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.1999,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_144",
+      "patient_id": "wmh_Amsterdam_144",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6146258122014254,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "wmh_Amsterdam_132",
+      "patient_id": "wmh_Amsterdam_132",
+      "timepoint_idx": 0,
+      "cohort": "WMH_Train",
+      "center": "WMH_Amsterdam",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6879253548069584,
+      "raw_slice_mm": 3.0,
+      "raw_zooms": [
+        1.2,
+        0.9766,
+        3.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P1_T1",
+      "patient_id": "mslesseg_P1",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7315002441406249,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P1_T2",
+      "patient_id": "mslesseg_P1",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7315002441406249,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P1_T3",
+      "patient_id": "mslesseg_P1",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7315002441406249,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P10_T1",
+      "patient_id": "mslesseg_P10",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8557968139648435,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P10_T2",
+      "patient_id": "mslesseg_P10",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8557968139648435,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P11_T1",
+      "patient_id": "mslesseg_P11",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.53145751953125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P11_T2",
+      "patient_id": "mslesseg_P11",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.53145751953125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P12_T1",
+      "patient_id": "mslesseg_P12",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7299346923828125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P12_T2",
+      "patient_id": "mslesseg_P12",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7299346923828125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P12_T3",
+      "patient_id": "mslesseg_P12",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7299346923828125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P12_T4",
+      "patient_id": "mslesseg_P12",
+      "timepoint_idx": 3,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7299346923828125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P13_T1",
+      "patient_id": "mslesseg_P13",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8844711303710937,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P13_T2",
+      "patient_id": "mslesseg_P13",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8844711303710937,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P14_T1",
+      "patient_id": "mslesseg_P14",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7431800842285154,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P14_T2",
+      "patient_id": "mslesseg_P14",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7431800842285154,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P14_T3",
+      "patient_id": "mslesseg_P14",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7431800842285154,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P14_T4",
+      "patient_id": "mslesseg_P14",
+      "timepoint_idx": 3,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7431800842285154,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P15_T1",
+      "patient_id": "mslesseg_P15",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6856933593749999,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P16_T1",
+      "patient_id": "mslesseg_P16",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7900390625,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P17_T1",
+      "patient_id": "mslesseg_P17",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.836158752441406,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P18_T1",
+      "patient_id": "mslesseg_P18",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7433242797851562,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P19_T1",
+      "patient_id": "mslesseg_P19",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7750167846679688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P19_T2",
+      "patient_id": "mslesseg_P19",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7750167846679688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P19_T3",
+      "patient_id": "mslesseg_P19",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7750167846679688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P19_T4",
+      "patient_id": "mslesseg_P19",
+      "timepoint_idx": 3,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7750167846679688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P2_T1",
+      "patient_id": "mslesseg_P2",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.649949645996094,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P2_T2",
+      "patient_id": "mslesseg_P2",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.649949645996094,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P2_T3",
+      "patient_id": "mslesseg_P2",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.649949645996094,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P2_T4",
+      "patient_id": "mslesseg_P2",
+      "timepoint_idx": 3,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.649949645996094,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P20_T1",
+      "patient_id": "mslesseg_P20",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5098876953125002,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P20_T2",
+      "patient_id": "mslesseg_P20",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5098876953125002,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P20_T3",
+      "patient_id": "mslesseg_P20",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5098876953125002,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P21_T1",
+      "patient_id": "mslesseg_P21",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7208297729492186,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P22_T1",
+      "patient_id": "mslesseg_P22",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.770556640625,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P22_T2",
+      "patient_id": "mslesseg_P22",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.770556640625,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P23_T1",
+      "patient_id": "mslesseg_P23",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7986953735351563,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P24_T1",
+      "patient_id": "mslesseg_P24",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5508712768554687,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P25_T1",
+      "patient_id": "mslesseg_P25",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7804244995117189,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P26_T1",
+      "patient_id": "mslesseg_P26",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7979202270507812,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P27_T1",
+      "patient_id": "mslesseg_P27",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.76766357421875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P28_T1",
+      "patient_id": "mslesseg_P28",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8000984191894531,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P28_T2",
+      "patient_id": "mslesseg_P28",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8000984191894531,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P29_T1",
+      "patient_id": "mslesseg_P29",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8354454040527344,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P3_T1",
+      "patient_id": "mslesseg_P3",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7126781463623046,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P3_T2",
+      "patient_id": "mslesseg_P3",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7126781463623046,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P3_T3",
+      "patient_id": "mslesseg_P3",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7126781463623046,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P3_T4",
+      "patient_id": "mslesseg_P3",
+      "timepoint_idx": 3,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7126781463623046,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P30_T1",
+      "patient_id": "mslesseg_P30",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.76766357421875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P31_T1",
+      "patient_id": "mslesseg_P31",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8199539184570312,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P31_T2",
+      "patient_id": "mslesseg_P31",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8199539184570312,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P32_T1",
+      "patient_id": "mslesseg_P32",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7357192993164061,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P33_T1",
+      "patient_id": "mslesseg_P33",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6936569213867188,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P33_T2",
+      "patient_id": "mslesseg_P33",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6936569213867188,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P34_T1",
+      "patient_id": "mslesseg_P34",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8419189453125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P35_T1",
+      "patient_id": "mslesseg_P35",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8243194580078126,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P36_T1",
+      "patient_id": "mslesseg_P36",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8220550537109372,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P37_T1",
+      "patient_id": "mslesseg_P37",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6826591491699219,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P38_T1",
+      "patient_id": "mslesseg_P38",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6390228271484375,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P39_T1",
+      "patient_id": "mslesseg_P39",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7747268676757812,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P4_T1",
+      "patient_id": "mslesseg_P4",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.713177490234375,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P4_T2",
+      "patient_id": "mslesseg_P4",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.713177490234375,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P4_T3",
+      "patient_id": "mslesseg_P4",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.713177490234375,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P40_T1",
+      "patient_id": "mslesseg_P40",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8104782104492188,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P41_T1",
+      "patient_id": "mslesseg_P41",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7062873840332031,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P42_T1",
+      "patient_id": "mslesseg_P42",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.746704864501953,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P43_T1",
+      "patient_id": "mslesseg_P43",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8454147338867186,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P44_T1",
+      "patient_id": "mslesseg_P44",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 2.724334716796875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P45_T1",
+      "patient_id": "mslesseg_P45",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 2.7546051025390623,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P46_T1",
+      "patient_id": "mslesseg_P46",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7441368103027344,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P47_T1",
+      "patient_id": "mslesseg_P47",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6917057037353516,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P48_T1",
+      "patient_id": "mslesseg_P48",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L1",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.865313720703125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P49_T1",
+      "patient_id": "mslesseg_P49",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.780160903930664,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P49_T2",
+      "patient_id": "mslesseg_P49",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.780160903930664,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P5_T1",
+      "patient_id": "mslesseg_P5",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8452339172363281,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P5_T2",
+      "patient_id": "mslesseg_P5",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.8452339172363281,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P50_T1",
+      "patient_id": "mslesseg_P50",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7267211914062501,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P50_T2",
+      "patient_id": "mslesseg_P50",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7267211914062501,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P51_T1",
+      "patient_id": "mslesseg_P51",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6928054809570314,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P51_T2",
+      "patient_id": "mslesseg_P51",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6928054809570314,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P52_T1",
+      "patient_id": "mslesseg_P52",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7658187866210935,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P52_T2",
+      "patient_id": "mslesseg_P52",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7658187866210935,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P53_T1",
+      "patient_id": "mslesseg_P53",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 2.724334716796875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P53_T2",
+      "patient_id": "mslesseg_P53",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "DEV_11",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 2.724334716796875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P6_T1",
+      "patient_id": "mslesseg_P6",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.78363037109375,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P6_T2",
+      "patient_id": "mslesseg_P6",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.78363037109375,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P6_T3",
+      "patient_id": "mslesseg_P6",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.78363037109375,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P7_T1",
+      "patient_id": "mslesseg_P7",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6568618774414063,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P7_T2",
+      "patient_id": "mslesseg_P7",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6568618774414063,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P8_T1",
+      "patient_id": "mslesseg_P8",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6698772430419921,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P8_T2",
+      "patient_id": "mslesseg_P8",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6698772430419921,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P9_T1",
+      "patient_id": "mslesseg_P9",
+      "timepoint_idx": 0,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7823486328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P9_T2",
+      "patient_id": "mslesseg_P9",
+      "timepoint_idx": 1,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7823486328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "mslesseg_P9_T3",
+      "patient_id": "mslesseg_P9",
+      "timepoint_idx": 2,
+      "cohort": "MSLesSeg_Train",
+      "center": "MSLesSeg_Clinical",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.7823486328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training01_01",
+      "patient_id": "isbi_tr_training01",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6695709228515625,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training01_02",
+      "patient_id": "isbi_tr_training01",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6695709228515625,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training01_03",
+      "patient_id": "isbi_tr_training01",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6695709228515625,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training01_04",
+      "patient_id": "isbi_tr_training01",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6695709228515625,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training02_01",
+      "patient_id": "isbi_tr_training02",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.367163848876953,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training02_02",
+      "patient_id": "isbi_tr_training02",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.367163848876953,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training02_03",
+      "patient_id": "isbi_tr_training02",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.367163848876953,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training02_04",
+      "patient_id": "isbi_tr_training02",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.367163848876953,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training03_01",
+      "patient_id": "isbi_tr_training03",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5182342529296875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training03_02",
+      "patient_id": "isbi_tr_training03",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5182342529296875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training03_03",
+      "patient_id": "isbi_tr_training03",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5182342529296875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training03_04",
+      "patient_id": "isbi_tr_training03",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5182342529296875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training03_05",
+      "patient_id": "isbi_tr_training03",
+      "timepoint_idx": 4,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5182342529296875,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training04_01",
+      "patient_id": "isbi_tr_training04",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5814880371093751,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training04_02",
+      "patient_id": "isbi_tr_training04",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5814880371093751,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training04_03",
+      "patient_id": "isbi_tr_training04",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5814880371093751,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training04_04",
+      "patient_id": "isbi_tr_training04",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5814880371093751,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training05_01",
+      "patient_id": "isbi_tr_training05",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3102569580078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training05_02",
+      "patient_id": "isbi_tr_training05",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3102569580078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training05_03",
+      "patient_id": "isbi_tr_training05",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3102569580078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_tr_training05_04",
+      "patient_id": "isbi_tr_training05",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Train",
+      "center": "JHU_Philips3T",
+      "ontology": "L2",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3102569580078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test01_01",
+      "patient_id": "isbi_u_test01",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3316192626953125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test01_02",
+      "patient_id": "isbi_u_test01",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3316192626953125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test01_03",
+      "patient_id": "isbi_u_test01",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3316192626953125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test01_04",
+      "patient_id": "isbi_u_test01",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3316192626953125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test02_01",
+      "patient_id": "isbi_u_test02",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.32491455078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test02_02",
+      "patient_id": "isbi_u_test02",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.32491455078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test02_03",
+      "patient_id": "isbi_u_test02",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.32491455078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test02_04",
+      "patient_id": "isbi_u_test02",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.32491455078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test02_05",
+      "patient_id": "isbi_u_test02",
+      "timepoint_idx": 4,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.32491455078125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test03_01",
+      "patient_id": "isbi_u_test03",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.401219940185547,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test03_02",
+      "patient_id": "isbi_u_test03",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.401219940185547,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test03_03",
+      "patient_id": "isbi_u_test03",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.401219940185547,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test03_04",
+      "patient_id": "isbi_u_test03",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.401219940185547,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test04_01",
+      "patient_id": "isbi_u_test04",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4719963073730469,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test04_02",
+      "patient_id": "isbi_u_test04",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4719963073730469,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test04_03",
+      "patient_id": "isbi_u_test04",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4719963073730469,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test04_04",
+      "patient_id": "isbi_u_test04",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4719963073730469,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test05_01",
+      "patient_id": "isbi_u_test05",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4734001159667969,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test05_02",
+      "patient_id": "isbi_u_test05",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4734001159667969,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test05_03",
+      "patient_id": "isbi_u_test05",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4734001159667969,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test05_04",
+      "patient_id": "isbi_u_test05",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4734001159667969,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test06_01",
+      "patient_id": "isbi_u_test06",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6940116882324219,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test06_02",
+      "patient_id": "isbi_u_test06",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6940116882324219,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test06_03",
+      "patient_id": "isbi_u_test06",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6940116882324219,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test06_04",
+      "patient_id": "isbi_u_test06",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.6940116882324219,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test07_01",
+      "patient_id": "isbi_u_test07",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3706588745117188,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test07_02",
+      "patient_id": "isbi_u_test07",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3706588745117188,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test07_03",
+      "patient_id": "isbi_u_test07",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3706588745117188,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test07_04",
+      "patient_id": "isbi_u_test07",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3706588745117188,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test08_01",
+      "patient_id": "isbi_u_test08",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5779022216796876,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test08_02",
+      "patient_id": "isbi_u_test08",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5779022216796876,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test08_03",
+      "patient_id": "isbi_u_test08",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5779022216796876,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test08_04",
+      "patient_id": "isbi_u_test08",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5779022216796876,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test09_01",
+      "patient_id": "isbi_u_test09",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4040367126464843,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test09_02",
+      "patient_id": "isbi_u_test09",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4040367126464843,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test09_03",
+      "patient_id": "isbi_u_test09",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4040367126464843,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test09_04",
+      "patient_id": "isbi_u_test09",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4040367126464843,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test10_01",
+      "patient_id": "isbi_u_test10",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.392120361328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test10_02",
+      "patient_id": "isbi_u_test10",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.392120361328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test10_03",
+      "patient_id": "isbi_u_test10",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.392120361328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test10_04",
+      "patient_id": "isbi_u_test10",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.392120361328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test10_05",
+      "patient_id": "isbi_u_test10",
+      "timepoint_idx": 4,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.392120361328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test10_06",
+      "patient_id": "isbi_u_test10",
+      "timepoint_idx": 5,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.392120361328125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test11_01",
+      "patient_id": "isbi_u_test11",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4112472534179688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test11_02",
+      "patient_id": "isbi_u_test11",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4112472534179688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test11_03",
+      "patient_id": "isbi_u_test11",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4112472534179688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test11_04",
+      "patient_id": "isbi_u_test11",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4112472534179688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test11_05",
+      "patient_id": "isbi_u_test11",
+      "timepoint_idx": 4,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.4112472534179688,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test12_01",
+      "patient_id": "isbi_u_test12",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5173736572265626,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test12_02",
+      "patient_id": "isbi_u_test12",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5173736572265626,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test12_03",
+      "patient_id": "isbi_u_test12",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5173736572265626,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test12_04",
+      "patient_id": "isbi_u_test12",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.5173736572265626,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test13_01",
+      "patient_id": "isbi_u_test13",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3157501220703125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test13_02",
+      "patient_id": "isbi_u_test13",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3157501220703125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test13_03",
+      "patient_id": "isbi_u_test13",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3157501220703125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test13_04",
+      "patient_id": "isbi_u_test13",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3157501220703125,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test14_01",
+      "patient_id": "isbi_u_test14",
+      "timepoint_idx": 0,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3499519348144533,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test14_02",
+      "patient_id": "isbi_u_test14",
+      "timepoint_idx": 1,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3499519348144533,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test14_03",
+      "patient_id": "isbi_u_test14",
+      "timepoint_idx": 2,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3499519348144533,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test14_04",
+      "patient_id": "isbi_u_test14",
+      "timepoint_idx": 3,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3499519348144533,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "scan_id": "isbi_u_test14_05",
+      "patient_id": "isbi_u_test14",
+      "timepoint_idx": 4,
+      "cohort": "ISBI2015_Unlabeled",
+      "center": "JHU_Philips3T",
+      "ontology": "L0",
+      "split_role": "D_pre",
+      "is_ljubljana": false,
+      "has_wmh_class2": false,
+      "std_voxel_mm3": 1.3499519348144533,
+      "raw_slice_mm": 1.0,
+      "raw_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "mslesseg_test22": [
+    {
+      "scan_id": "mslesseg_TEST_P54",
+      "patient_id": "P54",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.7171554565429688,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 921
+    },
+    {
+      "scan_id": "mslesseg_TEST_P55",
+      "patient_id": "P55",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.7450012207031251,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 3898
+    },
+    {
+      "scan_id": "mslesseg_TEST_P56",
+      "patient_id": "P56",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.7177001953124997,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 1206
+    },
+    {
+      "scan_id": "mslesseg_TEST_P57",
+      "patient_id": "P57",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.7319488525390625,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 29712
+    },
+    {
+      "scan_id": "mslesseg_TEST_P58",
+      "patient_id": "P58",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.7320770263671872,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 4901
+    },
+    {
+      "scan_id": "mslesseg_TEST_P59",
+      "patient_id": "P59",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.9716445922851562,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 1515
+    },
+    {
+      "scan_id": "mslesseg_TEST_P60",
+      "patient_id": "P60",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.747412109375,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 4769
+    },
+    {
+      "scan_id": "mslesseg_TEST_P61",
+      "patient_id": "P61",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.8374427795410155,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 3298
+    },
+    {
+      "scan_id": "mslesseg_TEST_P62",
+      "patient_id": "P62",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.6986236572265623,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 3315
+    },
+    {
+      "scan_id": "mslesseg_TEST_P63",
+      "patient_id": "P63",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.8082122802734375,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 1989
+    },
+    {
+      "scan_id": "mslesseg_TEST_P64",
+      "patient_id": "P64",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.9870147705078125,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 3041
+    },
+    {
+      "scan_id": "mslesseg_TEST_P65",
+      "patient_id": "P65",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.8144550323486328,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 17714
+    },
+    {
+      "scan_id": "mslesseg_TEST_P66",
+      "patient_id": "P66",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.6558456420898438,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 12853
+    },
+    {
+      "scan_id": "mslesseg_TEST_P67",
+      "patient_id": "P67",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.793701171875,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 15976
+    },
+    {
+      "scan_id": "mslesseg_TEST_P68",
+      "patient_id": "P68",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.7770660400390623,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 690
+    },
+    {
+      "scan_id": "mslesseg_TEST_P69",
+      "patient_id": "P69",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.8087196350097656,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 4048
+    },
+    {
+      "scan_id": "mslesseg_TEST_P70",
+      "patient_id": "P70",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.9684890747070312,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 5983
+    },
+    {
+      "scan_id": "mslesseg_TEST_P71",
+      "patient_id": "P71",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.8199539184570312,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 2337
+    },
+    {
+      "scan_id": "mslesseg_TEST_P72",
+      "patient_id": "P72",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.67701416015625,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 22632
+    },
+    {
+      "scan_id": "mslesseg_TEST_P73",
+      "patient_id": "P73",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.8536567687988281,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 8197
+    },
+    {
+      "scan_id": "mslesseg_TEST_P74",
+      "patient_id": "P74",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.7665878295898438,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 1447
+    },
+    {
+      "scan_id": "mslesseg_TEST_P75",
+      "patient_id": "P75",
+      "scanner": "MSLesSeg_TestScanner",
+      "has_t2": true,
+      "std_voxel_mm3": 1.8656158447265625,
+      "raw_slice_mm": 1.0,
+      "gt_voxels": 6321
+    }
+  ],
+  "gate0": {
+    "status": "PASSED",
+    "total_upstream_scans": 318,
+    "d_pre_scans": 299,
+    "d_pre_zero_ljubljana_scans": 269,
+    "dev_11_scans": 19,
+    "locked_downstream_scans": 142,
+    "cross_pool_pair_comparisons": 45156,
+    "sha256_collisions": 0,
+    "r_max_overall": 0.5725,
+    "r_max_pair": [
+      "mslesseg_P15_T1",
+      "mslesseg_TEST_P54"
+    ],
+    "r_max_vs_msseg2": 0.4439,
+    "r_max_vs_openmsdata": 0.3456,
+    "r_max_vs_mslesseg_test22": 0.5725,
+    "cohort_counts": {
+      "ISBI2015_Train": 21,
+      "ISBI2015_Unlabeled": 61,
+      "Ljubljana3T": 30,
+      "MSLesSeg_Train": 93,
+      "MSSEG2016": 53,
+      "WMH_Train": 60
+    },
+    "ontology_counts_d_pre": {
+      "L0": 61,
+      "L1": 165,
+      "L2": 73
+    },
+    "wmh_class2_excluded_voxels": 60988
+  },
+  "gate1": {
+    "num_rim_pairs": 21,
+    "naive_cutmix_seam_auroc": 0.6054,
+    "poisson_psf_seam_auroc": 0.8413,
+    "gate1_threshold": 0.58,
+    "gate1_passed": false,
+    "total_verified_plaques_in_bank": 10308,
+    "strata_counts": {
+      "lt25": 4033,
+      "25_100": 4211,
+      "gt100": 2064
+    }
+  },
+  "elapsed_sec": 799.9
+}

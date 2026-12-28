@@ -1,0 +1,78 @@
+# =====================================================================
+# ChangeJEPA-3D Canonical Pre-Training & Fine-Tuning Configuration
+# Synchronized 1-to-1 with the IEEE TMI Manuscript (Sections III & IV)
+# =====================================================================
+
+seed: 20261201
+
+data:
+  target_shape_ras: [128, 160, 128]
+  crop_size_zyx: [48, 48, 48]
+  in_channels: 5                  # [I_1, I_2, I_2 - I_1, p_1, p_2] (or 3 for prior-free FLAIR)
+  prior_channel_dropout_prob: 0.20
+
+architecture:
+  backbone_families: [segres, attn, swin]
+  base_channels: 24
+  multiscale_token_dim: 336       # [AvgPool2(s2:48), s3:96, Up2(s4:192)] on stride-4 grid
+  d_path: 128
+  d_acq: 64
+  predictor_dim: 192
+  predictor_heads: 6
+  num_registers: 4
+  context_only_film: true         # Strict zero access to masked target cuboids
+
+interventions:
+  cuboid_mask_ratio_range: [0.40, 0.55]
+  plaque_injection_prob: 0.45
+  punctate_lt25_sampling_prob: 0.70
+  poisson_collar_voxels: 2
+  poisson_screen_alpha: 0.25
+  poisson_jacobi_iters: 16
+  slice_thickness_range_mm: [1.2, 4.8]
+  rf_bias_clamp: [0.72, 1.32]
+  rician_sigma_range: [0.010, 0.035]
+  shear_gate_tau: 0.35
+  shear_gate_sigma: 0.25
+  shear_gate_w_min: 0.08
+
+losses:
+  eps_dz: 0.05
+  lesion_gamma_min: 0.25
+  lesion_kappa_v: 0.50
+  lesion_omega_max: 6.0
+  dual_sigreg_projections: 128
+  dual_sigreg_quadrature_nodes: 17
+  ontology_tau: 0.22
+  lambda_pred: 1.00
+  lambda_dead: 0.35
+  lambda_les: 0.45
+  lambda_acq: 0.30
+  lambda_sig: 0.05
+  lambda_ont: 0.40
+
+stage0_optimization:
+  optimizer: AdamW
+  lr_main: 3.0e-4
+  lr_early_stem: 7.5e-5
+  weight_decay: 0.03
+  total_steps: 1000
+  early_stem_warmup_freeze_steps: 180
+  batch_size_segres_attn: 10
+  batch_size_swin: 8
+  ema_momentum_start: 0.985
+  ema_momentum_end: 0.995
+
+stage1_finetuning:
+  epochs_pretrained_cnn: 64       # 14-epoch head warmup + 50-epoch joint LP-FT
+  epochs_pretrained_swin: 80
+  epochs_scratch: 80
+  epochs_heavy_scratch: 240
+  l2_sp_weight: 2.5e-4
+  patch_size_zyx: [64, 64, 64]
+  batch_size: 8
+  patches_per_epoch: 48
+  seeds_primary: [0, 1, 2]
+  crc_target_fp_per_scan: 2.00
+  crc_cap_b: 5.0
+  min_lesion_voxels: 3

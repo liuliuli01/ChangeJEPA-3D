@@ -1,0 +1,2133 @@
+{
+  "msseg2_count": 40,
+  "msseg2_pos": 29,
+  "msseg2_neg": 11,
+  "msseg2_philips_3t": 24,
+  "openmsdata_count": 20,
+  "openmsdata_shifted": 12,
+  "openmsdata_matched": 8,
+  "msseg2_subjects": [
+    {
+      "subject_id": "013",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5000022053718567,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.277512451887397,
+      "gt_voxels_native": 40,
+      "gt_voxels_std": 21,
+      "prior_lesion_burden": 0.005220672607596093,
+      "wm_frac": 0.40671580017012143,
+      "gm_frac": 0.3920176134666141,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "015",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.4999973475933075,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.406310000099005,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.0007719873626586551,
+      "wm_frac": 0.4081039296910215,
+      "gm_frac": 0.39623551631371445,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "016",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.49999842047691345,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.209749278163058,
+      "gt_voxels_native": 743,
+      "gt_voxels_std": 385,
+      "prior_lesion_burden": 0.0037045140816007057,
+      "wm_frac": 0.4113673881797094,
+      "gm_frac": 0.3939219285887091,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "018",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        320,
+        240,
+        240
+      ],
+      "native_zooms": [
+        0.5599989295005798,
+        1.0416666269302368,
+        1.0416666269302368
+      ],
+      "std_voxel_mm3": 1.39319500534936,
+      "gt_voxels_native": 364,
+      "gt_voxels_std": 220,
+      "prior_lesion_burden": 0.012726604995214148,
+      "wm_frac": 0.37127024106617007,
+      "gm_frac": 0.42123394956589966,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Achieva",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Achieva",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "019",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        320,
+        512,
+        512
+      ],
+      "native_zooms": [
+        0.5,
+        0.48828125,
+        0.48828125
+      ],
+      "std_voxel_mm3": 2.1139891032362357,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.01257691461128768,
+      "wm_frac": 0.2673495109289196,
+      "gm_frac": 0.5164007396700645,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Avanto",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Avanto",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "020",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        277,
+        384,
+        384
+      ],
+      "native_zooms": [
+        0.6500012874603271,
+        0.5989583134651184,
+        0.5989583134651184
+      ],
+      "std_voxel_mm3": 1.2654868028249842,
+      "gt_voxels_native": 201,
+      "gt_voxels_std": 43,
+      "prior_lesion_burden": 0.0047625770885067874,
+      "wm_frac": 0.39789342937848415,
+      "gm_frac": 0.3828868359637782,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Achieva",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Achieva",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "021",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.500001072883606,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.581505540554362,
+      "gt_voxels_native": 2227,
+      "gt_voxels_std": 801,
+      "prior_lesion_burden": 0.019118275803704295,
+      "wm_frac": 0.38166598344015473,
+      "gm_frac": 0.4002197413001132,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "024",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.4999963045120239,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.4836877587874608,
+      "gt_voxels_native": 703,
+      "gt_voxels_std": 304,
+      "prior_lesion_burden": 0.006470985720211169,
+      "wm_frac": 0.39603971000325205,
+      "gm_frac": 0.3980649357477659,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "026",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        144,
+        192,
+        192
+      ],
+      "native_zooms": [
+        1.25,
+        1.25,
+        1.25
+      ],
+      "std_voxel_mm3": 1.439809799194336,
+      "gt_voxels_native": 376,
+      "gt_voxels_std": 694,
+      "prior_lesion_burden": 0.00888420323169495,
+      "wm_frac": 0.4128640304915151,
+      "gm_frac": 0.3923057095531066,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Skyra",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Skyra",
+        "field": "3.0"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "027",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5000029802322388,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.1706985535459447,
+      "gt_voxels_native": 1059,
+      "gt_voxels_std": 509,
+      "prior_lesion_burden": 0.010031287712042165,
+      "wm_frac": 0.4107865911917606,
+      "gm_frac": 0.3854385546666371,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "029",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        144,
+        512,
+        512
+      ],
+      "native_zooms": [
+        1.0999999046325684,
+        0.498046875,
+        0.498046875
+      ],
+      "std_voxel_mm3": 1.3805213269749106,
+      "gt_voxels_native": 802,
+      "gt_voxels_std": 44,
+      "prior_lesion_burden": 0.0002392652518186305,
+      "wm_frac": 0.4047359498723203,
+      "gm_frac": 0.40000965644514064,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Verio",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Verio",
+        "field": "3.0"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "030",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        256,
+        448,
+        512
+      ],
+      "native_zooms": [
+        0.6200000047683716,
+        0.546875,
+        0.546875
+      ],
+      "std_voxel_mm3": 1.5920709067931624,
+      "gt_voxels_native": 705,
+      "gt_voxels_std": 103,
+      "prior_lesion_burden": 0.010580211944181434,
+      "wm_frac": 0.4083989805722833,
+      "gm_frac": 0.38137954685658126,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Aera",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Aera",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "032",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.49999743700027466,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.4643971976279357,
+      "gt_voxels_native": 53,
+      "gt_voxels_std": 22,
+      "prior_lesion_burden": 0.0019643566249466855,
+      "wm_frac": 0.4080842880884797,
+      "gm_frac": 0.3948669348315268,
+      "scanner_t1": {
+        "vendor": "Philips Medical Systems",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips Medical Systems",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "035",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        280,
+        512,
+        512
+      ],
+      "native_zooms": [
+        0.6499989628791809,
+        0.48828125,
+        0.48828125
+      ],
+      "std_voxel_mm3": 1.3134664147571506,
+      "gt_voxels_native": 763,
+      "gt_voxels_std": 119,
+      "prior_lesion_burden": 0.008746001732184407,
+      "wm_frac": 0.40606627804045203,
+      "gm_frac": 0.37041501685342776,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Skyra",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Skyra",
+        "field": "3.0"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "037",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5000016093254089,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.3265306683957894,
+      "gt_voxels_native": 21,
+      "gt_voxels_std": 9,
+      "prior_lesion_burden": 0.006613890324947074,
+      "wm_frac": 0.4037072443760271,
+      "gm_frac": 0.38726590245907716,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "039",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        320,
+        240,
+        240
+      ],
+      "native_zooms": [
+        0.5599989295005798,
+        1.0416666269302368,
+        1.0416666269302368
+      ],
+      "std_voxel_mm3": 1.3658774562248628,
+      "gt_voxels_native": 12359,
+      "gt_voxels_std": 6442,
+      "prior_lesion_burden": 0.008761830385128145,
+      "wm_frac": 0.40503965553708443,
+      "gm_frac": 0.3931836692114736,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Achieva",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Achieva dStream",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": true
+    },
+    {
+      "subject_id": "043",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5000006556510925,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.3366533741406006,
+      "gt_voxels_native": 549,
+      "gt_voxels_std": 253,
+      "prior_lesion_burden": 0.0008931408917608482,
+      "wm_frac": 0.4119128862056868,
+      "gm_frac": 0.39083223431974057,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "047",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        176,
+        512,
+        512
+      ],
+      "native_zooms": [
+        1.0,
+        0.48828125,
+        0.48828125
+      ],
+      "std_voxel_mm3": 1.7342797946184874,
+      "gt_voxels_native": 60,
+      "gt_voxels_std": 10,
+      "prior_lesion_burden": 0.005886568577963071,
+      "wm_frac": 0.2980176609520961,
+      "gm_frac": 0.48866122006393836,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Verio",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Verio",
+        "field": "3.0"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "048",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.4999998211860657,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.118663531200076,
+      "gt_voxels_native": 284,
+      "gt_voxels_std": 156,
+      "prior_lesion_burden": 0.00971961533030139,
+      "wm_frac": 0.4004382384050591,
+      "gm_frac": 0.39353827478464504,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "049",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        261,
+        352,
+        352
+      ],
+      "native_zooms": [
+        0.6999994516372681,
+        0.7116504311561584,
+        0.7116504311561584
+      ],
+      "std_voxel_mm3": 1.344174801046569,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.00885608046375979,
+      "wm_frac": 0.3956899543980179,
+      "gm_frac": 0.3947882879108866,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "051",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.284683821722865,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.02945034895208964,
+      "wm_frac": 0.3499611423665113,
+      "gm_frac": 0.42622655485634175,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "052",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.3479264453053474,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.0048265400602825,
+      "wm_frac": 0.4113699493705798,
+      "gm_frac": 0.3893382715076535,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "057",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.1641513992799446,
+      "gt_voxels_native": 1870,
+      "gt_voxels_std": 1018,
+      "prior_lesion_burden": 0.006551087833707732,
+      "wm_frac": 0.4173590873193701,
+      "gm_frac": 0.3830049792873545,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "061",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.2093514669686556,
+      "gt_voxels_native": 2179,
+      "gt_voxels_std": 1122,
+      "prior_lesion_burden": 0.020924236509703566,
+      "wm_frac": 0.37922419650989636,
+      "gm_frac": 0.4027903479983229,
+      "scanner_t1": {
+        "vendor": "Philips Medical Systems",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips Medical Systems",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "068",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        128,
+        448,
+        512
+      ],
+      "native_zooms": [
+        1.25,
+        0.517578125,
+        0.517578125
+      ],
+      "std_voxel_mm3": 1.3689917186638922,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.0064382983131339696,
+      "wm_frac": 0.3970151156582921,
+      "gm_frac": 0.3886385548888836,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Aera",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Aera",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "069",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        277,
+        384,
+        384
+      ],
+      "native_zooms": [
+        0.6500015258789062,
+        0.5989583134651184,
+        0.5989583134651184
+      ],
+      "std_voxel_mm3": 1.1878962196438787,
+      "gt_voxels_native": 8919,
+      "gt_voxels_std": 1932,
+      "prior_lesion_burden": 0.005888050080495674,
+      "wm_frac": 0.39791618370789555,
+      "gm_frac": 0.3786531154162272,
+      "scanner_t1": {
+        "vendor": "Philips Medical Systems",
+        "model": "Achieva",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "Philips Medical Systems",
+        "model": "Achieva",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "070",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        284,
+        512,
+        512
+      ],
+      "native_zooms": [
+        0.6400003433227539,
+        0.48828125,
+        0.48828125
+      ],
+      "std_voxel_mm3": 1.1675749998752392,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.019161578985633972,
+      "wm_frac": 0.3903114309237997,
+      "gm_frac": 0.38478293761753085,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "074",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.4999978244304657,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.6279447769829147,
+      "gt_voxels_native": 1144,
+      "gt_voxels_std": 449,
+      "prior_lesion_burden": 0.005793960046174242,
+      "wm_frac": 0.4048634180029136,
+      "gm_frac": 0.3965026540107572,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "077",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.4999977946281433,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.2447740693800196,
+      "gt_voxels_native": 180,
+      "gt_voxels_std": 102,
+      "prior_lesion_burden": 0.00908008547974987,
+      "wm_frac": 0.39482598561591314,
+      "gm_frac": 0.39883106727111883,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "083",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        176,
+        512,
+        512
+      ],
+      "native_zooms": [
+        1.0,
+        0.48828125,
+        0.48828125
+      ],
+      "std_voxel_mm3": 1.6482415958307683,
+      "gt_voxels_native": 613,
+      "gt_voxels_std": 110,
+      "prior_lesion_burden": 0.0002442601713245407,
+      "wm_frac": 0.3494689624079031,
+      "gm_frac": 0.45236755448770993,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Verio",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Verio",
+        "field": "3.0"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "084",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        274,
+        512,
+        512
+      ],
+      "native_zooms": [
+        0.6399964094161987,
+        0.48828125,
+        0.48828125
+      ],
+      "std_voxel_mm3": 1.1498160413180545,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.0036094001672922846,
+      "wm_frac": 0.41090562503024397,
+      "gm_frac": 0.3698913637086349,
+      "scanner_t1": {
+        "vendor": "Philips Medical Systems",
+        "model": "Achieva",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "Philips Healthcare",
+        "model": "Ingenia",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": true
+    },
+    {
+      "subject_id": "088",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        128,
+        448,
+        512
+      ],
+      "native_zooms": [
+        1.25,
+        0.517578125,
+        0.517578125
+      ],
+      "std_voxel_mm3": 1.353951784039964,
+      "gt_voxels_native": 104,
+      "gt_voxels_std": 40,
+      "prior_lesion_burden": 0.02983642364429169,
+      "wm_frac": 0.34660199632214184,
+      "gm_frac": 0.4250044166419067,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Aera",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Aera",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "089",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        277,
+        384,
+        384
+      ],
+      "native_zooms": [
+        0.6499989628791809,
+        0.5989583134651184,
+        0.5989583134651184
+      ],
+      "std_voxel_mm3": 1.2051073550470202,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.0033079966875462974,
+      "wm_frac": 0.39808901015932047,
+      "gm_frac": 0.37849151428874506,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Achieva",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Achieva",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "090",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        180,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.9999982714653015,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.2584816506169914,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.025888251711909036,
+      "wm_frac": 0.37934368316348377,
+      "gm_frac": 0.41521881611324846,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "091",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        144,
+        224,
+        256
+      ],
+      "native_zooms": [
+        1.0,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.3093049346935004,
+      "gt_voxels_native": 165,
+      "gt_voxels_std": 156,
+      "prior_lesion_burden": 0.000427884760535491,
+      "wm_frac": 0.39439835342448354,
+      "gm_frac": 0.40998751742511236,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Avanto_fit",
+        "field": "1.5"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Avanto_fit",
+        "field": "1.5"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "094",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        413,
+        400,
+        400
+      ],
+      "native_zooms": [
+        0.450003981590271,
+        0.625,
+        0.625
+      ],
+      "std_voxel_mm3": 1.2191122006673893,
+      "gt_voxels_native": 2491,
+      "gt_voxels_std": 426,
+      "prior_lesion_burden": 0.018058788156812198,
+      "wm_frac": 0.38909230432951236,
+      "gm_frac": 0.3847638238850692,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Achieva dStream",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Achieva dStream",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "095",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        176,
+        512,
+        512
+      ],
+      "native_zooms": [
+        1.0,
+        0.48828125,
+        0.48828125
+      ],
+      "std_voxel_mm3": 1.403932401444763,
+      "gt_voxels_native": 19937,
+      "gt_voxels_std": 3903,
+      "prior_lesion_burden": 0.0018910847232927073,
+      "wm_frac": 0.373959669998973,
+      "gm_frac": 0.4277876383432729,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "Verio",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "Verio",
+        "field": "3.0"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "096",
+      "is_positive": false,
+      "is_positive_std": false,
+      "native_shape": [
+        176,
+        256,
+        256
+      ],
+      "native_zooms": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "std_voxel_mm3": 1.425750732421875,
+      "gt_voxels_native": 0,
+      "gt_voxels_std": 0,
+      "prior_lesion_burden": 0.0005108476616681061,
+      "wm_frac": 0.4272874303211117,
+      "gm_frac": 0.38470806835727933,
+      "scanner_t1": {
+        "vendor": "SIEMENS",
+        "model": "prisma",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "SIEMENS",
+        "model": "prisma",
+        "field": "3.0"
+      },
+      "is_philips_3t": false,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "099",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.5000032186508179,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.3441519637997883,
+      "gt_voxels_native": 83,
+      "gt_voxels_std": 32,
+      "prior_lesion_burden": 0.001195520412815979,
+      "wm_frac": 0.4202235715847967,
+      "gm_frac": 0.38132838072784025,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    },
+    {
+      "subject_id": "100",
+      "is_positive": true,
+      "is_positive_std": true,
+      "native_shape": [
+        365,
+        256,
+        256
+      ],
+      "native_zooms": [
+        0.500000536441803,
+        0.9765625,
+        0.9765625
+      ],
+      "std_voxel_mm3": 1.4062389335460155,
+      "gt_voxels_native": 908,
+      "gt_voxels_std": 372,
+      "prior_lesion_burden": 0.043531705991927974,
+      "wm_frac": 0.34722233002173236,
+      "gm_frac": 0.41034519559143123,
+      "scanner_t1": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "scanner_t2": {
+        "vendor": "Philips",
+        "model": "Ingenia",
+        "field": "3.0"
+      },
+      "is_philips_3t": true,
+      "intra_scanner_changed": false
+    }
+  ],
+  "openmsdata_subjects": [
+    {
+      "subject_id": "patient01",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        320,
+        320,
+        36
+      ],
+      "raw_zooms_t1": [
+        0.719,
+        0.719,
+        4.0
+      ],
+      "raw_shape_t2": [
+        320,
+        320,
+        46
+      ],
+      "raw_zooms_t2": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "coreg_shape": [
+        325,
+        334,
+        53
+      ],
+      "coreg_zooms": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "std_voxel_mm3": 1.2670183820016312,
+      "gt_voxels_native": 2264,
+      "gt_voxels_std": 3600,
+      "prior_lesion_burden": 0.004160297463207248,
+      "wm_frac": 0.44127166296550113,
+      "gm_frac": 0.37221188825355717
+    },
+    {
+      "subject_id": "patient02",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        256,
+        256,
+        46
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        262,
+        274,
+        53
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.5473376938508325,
+      "gt_voxels_native": 416,
+      "gt_voxels_std": 955,
+      "prior_lesion_burden": 0.006238350600228465,
+      "wm_frac": 0.4447332668851392,
+      "gm_frac": 0.3704126390032343
+    },
+    {
+      "subject_id": "patient03",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        306,
+        384,
+        39
+      ],
+      "raw_zooms_t1": [
+        0.573,
+        0.573,
+        3.3
+      ],
+      "raw_shape_t2": [
+        320,
+        320,
+        48
+      ],
+      "raw_zooms_t2": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "coreg_shape": [
+        333,
+        361,
+        66
+      ],
+      "coreg_zooms": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "std_voxel_mm3": 1.272610191539221,
+      "gt_voxels_native": 2768,
+      "gt_voxels_std": 4708,
+      "prior_lesion_burden": 0.013801044351054188,
+      "wm_frac": 0.4418935931632312,
+      "gm_frac": 0.3695738415540769
+    },
+    {
+      "subject_id": "patient04",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        320,
+        320,
+        48
+      ],
+      "raw_zooms_t1": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        272,
+        268,
+        50
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.5110837705778823,
+      "gt_voxels_native": 516,
+      "gt_voxels_std": 1267,
+      "prior_lesion_burden": 0.0008082063382270052,
+      "wm_frac": 0.4470430669016413,
+      "gm_frac": 0.3722598393873586
+    },
+    {
+      "subject_id": "patient05",
+      "protocol_shifted": false,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        265,
+        267,
+        47
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.276437611323089,
+      "gt_voxels_native": 1620,
+      "gt_voxels_std": 3716,
+      "prior_lesion_burden": 0.010181552631605344,
+      "wm_frac": 0.44560894211160385,
+      "gm_frac": 0.3658347218028671
+    },
+    {
+      "subject_id": "patient06",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        50
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        267,
+        312,
+        81
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.5113971846459122,
+      "gt_voxels_native": 1667,
+      "gt_voxels_std": 3689,
+      "prior_lesion_burden": 0.004983390552924877,
+      "wm_frac": 0.4428818642643712,
+      "gm_frac": 0.372482291602909
+    },
+    {
+      "subject_id": "patient07",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        48
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        269,
+        296,
+        64
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.5094550656049146,
+      "gt_voxels_native": 2726,
+      "gt_voxels_std": 6373,
+      "prior_lesion_burden": 0.016529800489204615,
+      "wm_frac": 0.4342321604735284,
+      "gm_frac": 0.36523561553742684
+    },
+    {
+      "subject_id": "patient08",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        256,
+        256,
+        46
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        50
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        282,
+        292,
+        67
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.5577306393450263,
+      "gt_voxels_native": 6493,
+      "gt_voxels_std": 13806,
+      "prior_lesion_burden": 0.009788820925638344,
+      "wm_frac": 0.44176887564837997,
+      "gm_frac": 0.3711057585649542
+    },
+    {
+      "subject_id": "patient09",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        306,
+        384,
+        39
+      ],
+      "raw_zooms_t2": [
+        0.573,
+        0.573,
+        3.3
+      ],
+      "coreg_shape": [
+        314,
+        429,
+        55
+      ],
+      "coreg_zooms": [
+        0.573,
+        0.573,
+        3.3
+      ],
+      "std_voxel_mm3": 1.6155410342538215,
+      "gt_voxels_native": 8667,
+      "gt_voxels_std": 7407,
+      "prior_lesion_burden": 0.005921809542817912,
+      "wm_frac": 0.43475716610012216,
+      "gm_frac": 0.36766631381724213
+    },
+    {
+      "subject_id": "patient10",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        3.101
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        48
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        287,
+        296,
+        56
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.3476818069182313,
+      "gt_voxels_native": 692,
+      "gt_voxels_std": 1706,
+      "prior_lesion_burden": 0.004461699248171052,
+      "wm_frac": 0.4412132311994951,
+      "gm_frac": 0.3711692779494633
+    },
+    {
+      "subject_id": "patient11",
+      "protocol_shifted": false,
+      "raw_shape_t1": [
+        256,
+        256,
+        46
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        46
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        261,
+        260,
+        48
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.317376276011537,
+      "gt_voxels_native": 3725,
+      "gt_voxels_std": 9869,
+      "prior_lesion_burden": 0.015845174934144623,
+      "wm_frac": 0.4378835380106111,
+      "gm_frac": 0.36517270804734164
+    },
+    {
+      "subject_id": "patient12",
+      "protocol_shifted": false,
+      "raw_shape_t1": [
+        320,
+        320,
+        48
+      ],
+      "raw_zooms_t1": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "raw_shape_t2": [
+        320,
+        320,
+        48
+      ],
+      "raw_zooms_t2": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "coreg_shape": [
+        334,
+        352,
+        60
+      ],
+      "coreg_zooms": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "std_voxel_mm3": 1.6519034036411837,
+      "gt_voxels_native": 2614,
+      "gt_voxels_std": 3345,
+      "prior_lesion_burden": 0.011758799770443138,
+      "wm_frac": 0.43223553318065844,
+      "gm_frac": 0.3749835291862819
+    },
+    {
+      "subject_id": "patient13",
+      "protocol_shifted": false,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        260,
+        274,
+        55
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.4808000572289874,
+      "gt_voxels_native": 202,
+      "gt_voxels_std": 481,
+      "prior_lesion_burden": 0.0044585496787820115,
+      "wm_frac": 0.44435778403590603,
+      "gm_frac": 0.3744213675965854
+    },
+    {
+      "subject_id": "patient14",
+      "protocol_shifted": false,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        284,
+        278,
+        48
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.2497920956093533,
+      "gt_voxels_native": 7830,
+      "gt_voxels_std": 19409,
+      "prior_lesion_burden": 0.013459598183900131,
+      "wm_frac": 0.4351983456515298,
+      "gm_frac": 0.36007803303892444
+    },
+    {
+      "subject_id": "patient15",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        48
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        283,
+        285,
+        58
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.4183936194421403,
+      "gt_voxels_native": 1475,
+      "gt_voxels_std": 3578,
+      "prior_lesion_burden": 0.015088579169308114,
+      "wm_frac": 0.43314693387076936,
+      "gm_frac": 0.3706153284909423
+    },
+    {
+      "subject_id": "patient16",
+      "protocol_shifted": false,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        275,
+        293,
+        60
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.5906420331477256,
+      "gt_voxels_native": 2615,
+      "gt_voxels_std": 5509,
+      "prior_lesion_burden": 0.001633461579127943,
+      "wm_frac": 0.4389771552737936,
+      "gm_frac": 0.3732082091693945
+    },
+    {
+      "subject_id": "patient17",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        256,
+        256,
+        47
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        46
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        260,
+        264,
+        51
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.4625280669419183,
+      "gt_voxels_native": 4508,
+      "gt_voxels_std": 10386,
+      "prior_lesion_burden": 0.008508922110940212,
+      "wm_frac": 0.43751754569789375,
+      "gm_frac": 0.3675868190786482
+    },
+    {
+      "subject_id": "patient18",
+      "protocol_shifted": false,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        268,
+        260,
+        50
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.5173653139121543,
+      "gt_voxels_native": 3753,
+      "gt_voxels_std": 8309,
+      "prior_lesion_burden": 0.025635759205539205,
+      "wm_frac": 0.4323067313189489,
+      "gm_frac": 0.36348592965888155
+    },
+    {
+      "subject_id": "patient19",
+      "protocol_shifted": true,
+      "raw_shape_t1": [
+        306,
+        384,
+        39
+      ],
+      "raw_zooms_t1": [
+        0.573,
+        0.573,
+        3.3
+      ],
+      "raw_shape_t2": [
+        320,
+        320,
+        48
+      ],
+      "raw_zooms_t2": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "coreg_shape": [
+        328,
+        336,
+        53
+      ],
+      "coreg_zooms": [
+        0.719,
+        0.719,
+        3.0
+      ],
+      "std_voxel_mm3": 2.104374179784237,
+      "gt_voxels_native": 15685,
+      "gt_voxels_std": 14888,
+      "prior_lesion_burden": 0.008953602482262426,
+      "wm_frac": 0.44708923320407773,
+      "gm_frac": 0.36684260349484643
+    },
+    {
+      "subject_id": "patient20",
+      "protocol_shifted": false,
+      "raw_shape_t1": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t1": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "raw_shape_t2": [
+        256,
+        256,
+        44
+      ],
+      "raw_zooms_t2": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "coreg_shape": [
+        280,
+        304,
+        65
+      ],
+      "coreg_zooms": [
+        0.898,
+        0.898,
+        2.999
+      ],
+      "std_voxel_mm3": 1.4658412953475244,
+      "gt_voxels_native": 172,
+      "gt_voxels_std": 406,
+      "prior_lesion_burden": 0.0038619084666037403,
+      "wm_frac": 0.45143075581304104,
+      "gm_frac": 0.37078244843875763
+    }
+  ]
+}
